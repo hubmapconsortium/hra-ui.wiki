@@ -3,4 +3,4 @@
 
 
 ## Design Notes for Development
-- Functional Tissue Unit Explorer
+- [Functional Tissue Unit Explorer](https://github.com/hubmapconsortium/hra-ui/wiki/Functional-Tissue-Unit-Explorer---Design-Notes-for-Development)
