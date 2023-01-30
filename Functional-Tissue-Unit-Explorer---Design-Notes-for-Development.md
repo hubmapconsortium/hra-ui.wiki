@@ -37,6 +37,7 @@
 ![607B221C-51F8-4292-A810-7D99C0DECFD5](https://user-images.githubusercontent.com/97060856/215583723-ec78c226-5e84-404a-aa6a-a5508c2fe2db.GIF)
 - The cell type label tooltip should appear close to the cursor and follow the cursor around while hovering over all different regions in the medical illustration.
 - While hovering over a region in the medical illustration on the website, the cell type row should highlight in #F8F9FA to showcase the connection between the area and the data within the table. See below:
+![image](https://user-images.githubusercontent.com/97060856/215586107-2a6403dd-d5ab-4d40-9939-33c38853fef0.png)
 
 
 
