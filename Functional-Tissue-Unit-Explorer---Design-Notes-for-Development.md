@@ -3,6 +3,7 @@
 ## Functionality Notes
 ### Website Responsiveness
 - Please replicate the responsive resizing of the EUI for the FTU Explorer. The medical illustration module should grow and reduce in size depending on the screen, while the right side FTU Library and the left side areas should stay the same size.
+- Small breakpoints (480px and below) must display a [screen size notice modal](https://www.figma.com/file/VlNjSrctLEc0Wyu32FmnZq/Functional-Tissue-Unit-Explorer?node-id=881%3A69237&t=RxTixpLPrhnIRa4v-4) upon entering the FTU Explorer interface.
 
 ### General Notes
 - All links routing externally need to open in a new tab.
@@ -43,6 +44,10 @@
 
 ## User Stories
 
+### Website responsiveness
+- As a user, I want to know if the interface is optimized for certain breakpoints, so I can understand why it looks bad on a mobile device.
+- As a user, I want an interface to have responsive resizing, so I can view the interface in different contexts.
+
 ### Header
 - As a user, I want to click the About button to learn about the FTU Explorer in a new tab on the HRA Portal FTU Explorer page, so that I am educated about the Explorer, and so that my spot within the Explorer is preserved.
 - As a user, I want to click on the header logo to go to the landing page, so that I can start fresh or go back to the landing page.
@@ -78,6 +83,7 @@
 
 ### Footer
 - As a user, I want the illustration information button to open in a new tab so that I can see the DOI and metadata associated with the illustration.
+- As a user, I want to have options to download the illustration and datasets, so I can use these materials as needed.
 - As a user, I want the embed button to take me to GitHub so that I can directly access the code I need to embed web components on my website.
 - As a user, I want the contact button to open a modal so that I can directly contact the HRA team.
 - As a user, I want the HRA Portal button to open in a new tab, so I can explore all Human Reference Atlas options.
