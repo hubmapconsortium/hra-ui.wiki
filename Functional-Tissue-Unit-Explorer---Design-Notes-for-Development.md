@@ -3,7 +3,7 @@
 ## Functionality Notes
 ### Website Responsiveness
 - Please replicate the responsive resizing of the EUI for the FTU Explorer. The medical illustration module should grow and reduce in size depending on the screen, while the right side FTU Library and the left side areas should stay the same size.
-- Small breakpoints (480px and below) must display a [screen size notice modal](https://www.figma.com/file/VlNjSrctLEc0Wyu32FmnZq/Functional-Tissue-Unit-Explorer?node-id=881%3A69237&t=RxTixpLPrhnIRa4v-4) upon entering the FTU Explorer interface.
+- Small breakpoints (480px and below) must display a [screen size notice modal](https://www.figma.com/file/VlNjSrctLEc0Wyu32FmnZq/Functional-Tissue-Unit-Explorer?node-id=881%3A69237&t=RxTixpLPrhnIRa4v-4) upon entering the FTU Explorer interface. Two buttons are needed in this dialog modal. Option one in secondary button style: "Proceed to FTU Explorer", routing to the interface. Option two in primary button style: "Human Reference Atlas Portal", routing to the FTU Explorer HRA Portal page.
 
 ### General Notes
 - All links routing externally need to open in a new tab.
