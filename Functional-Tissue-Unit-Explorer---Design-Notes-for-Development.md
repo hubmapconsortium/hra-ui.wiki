@@ -10,6 +10,7 @@
 
 ### Landing Page
 - Metrics of the Human Reference Atlas should fade in 3 seconds after arriving at the website.
+![image](https://user-images.githubusercontent.com/97060856/216379422-0ff621a1-2870-4cc3-b739-516e9320cc6f.png)
 - Explore the Medical Illustrations of the Human Reference Atlas should slide/move in from the right side while the user scrolls down.
 
 ### FTU Library
