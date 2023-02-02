@@ -93,6 +93,7 @@
 - As a user, I want the option to embed a small or large web component on my website, so that I can display the FTU Explorer on my platform.
 - As a user, I want to embed the small web component on my webpage, so that I can feature it in my scrollytelling series.
 - As a user, I want to embed the large web component on my webpage, so that my users can explore HRA’s interactive FTU Explorer.
+- As a user, I want to embed the Medical Illustration on my webpage, so that I can create my own interactive experience with the FTU.
 
 ## Resources
 - [Figma Design File - FTU Explorer](https://www.figma.com/file/VlNjSrctLEc0Wyu32FmnZq/Functional-Tissue-Unit-Explorer?node-id=390%3A24677&t=RxTixpLPrhnIRa4v-4)
