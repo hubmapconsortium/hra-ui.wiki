@@ -4,4 +4,5 @@ Inspecting a component in the file will show the styles that Figma has set for t
 
 However, DO NOT COPY-PASTE these styles directly into your component! The goal is to make the components responsive (i.e., no hard-coding of positions, dimensions, etc).
 
-![Screenshot_20230206_020104](https://user-images.githubusercontent.com/36934022/217062779-70e8172a-e5e1-4b21-91a0-3468bcc1ee0e.png)
+
+![Screenshot 2023-02-06 140135](https://user-images.githubusercontent.com/36934022/217063103-e6a68cd0-6b06-4f35-bd50-37e66339cb9e.jpg)
