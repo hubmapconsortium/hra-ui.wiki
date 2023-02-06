@@ -1,3 +1,3 @@
 - [[Home]]
-- [[Developer-Guides]]
-- [[Functional-Tissue-Unit-Explorer---Design-Notes-for-Development]]
+- [[Developer Guides|Developer-Guides]]
+- [[Design Notes|Functional-Tissue-Unit-Explorer---Design-Notes-for-Development]]
