@@ -1,5 +1,8 @@
-# Guides
+# About
+This page contains guides and useful links for learning and developing better, more robust code. Please revisit and review whenever you need a refresher.
+
+## Guides
 - [[Using Figma for styling|Using-Figma-for-styling-components]]
 
-# Links
+## Links
 - [[Any vs. Unknown|https://dev.to/tomdohnal/typescript-any-vs-unknown-a-deep-dive-3iem]]
