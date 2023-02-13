@@ -5,6 +5,7 @@ This page contains guides and useful links for learning and developing better, m
 - [[Using Figma for styling|Using-Figma-for-styling-components]]
 - [[Dependency Injection|Dependency-Injection]]
 - [[Responsive design|Responsive-design]]
+- [[Using NX Console|Using-NX-Console]]
 
 ## Links
 - [[Any vs. Unknown|https://dev.to/tomdohnal/typescript-any-vs-unknown-a-deep-dive-3iem]]
