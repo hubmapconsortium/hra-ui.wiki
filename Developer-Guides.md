@@ -11,3 +11,11 @@ This page contains guides and useful links for learning and developing better, m
 - [[Any vs. Unknown|https://dev.to/tomdohnal/typescript-any-vs-unknown-a-deep-dive-3iem]]
 - [[Jest testing framework|https://jestjs.io/]]
 - [[Shallow rendering|https://github.com/getsaf/shallow-render#readme]]
+
+## Atomic Design
+- The original: https://bradfrost.com/blog/post/atomic-web-design/
+- The book (chapter 2 especially): https://atomicdesign.bradfrost.com/chapter-2/
+- Molecule vs Organism:
+  - https://bradfrost.com/blog/link/making-sense-of-atomic-design-molecules-and-organisms/
+  - https://www.futurelearn.com/info/blog/atomic-design-molecules-organisms
+- An example storybook that uses the design pattern: https://gamut.codecademy.com/?path=/docs/gamut--page
