@@ -11,6 +11,7 @@ This page contains guides and useful links for learning and developing better, m
 - [[Any vs. Unknown|https://dev.to/tomdohnal/typescript-any-vs-unknown-a-deep-dive-3iem]]
 - [[Jest testing framework|https://jestjs.io/]]
 - [[Shallow rendering|https://github.com/getsaf/shallow-render#readme]]
+- [[NGXS state|https://www.ngxs.io/]]
 
 ## Atomic Design
 - The original: https://bradfrost.com/blog/post/atomic-web-design/
