@@ -1,9 +1,17 @@
+
 # **Welcome to the hra-ui wiki!**
 
-## Design Notes for Development
-- [Functional Tissue Unit Explorer](https://github.com/hubmapconsortium/hra-ui/wiki/Functional-Tissue-Unit-Explorer---Design-Notes-for-Development)
+![cover page](https://github.com/hubmapconsortium/hra-ui/assets/97060856/1787f4c0-02dd-4cb4-8f37-606497f9640e)
 
-## Resources
-- [Human Reference Atlas Design System - Figma Design System File](https://www.figma.com/file/gQEMLugLjweDvbsNNUVffD/Human-Atlas-Design-System?node-id=229%3A695&t=SRB1jnWWSv7MBtaE-4)
+## Figma Design System
+- [Style Guide](https://www.figma.com/file/gQEMLugLjweDvbsNNUVffD/Human-Reference-Atlas-Design-System?type=design&node-id=0-1&mode=design)
+- [Component Library](https://www.figma.com/file/gQEMLugLjweDvbsNNUVffD/Human-Reference-Atlas-Design-System?type=design&node-id=103-4&mode=design)
 
-![cover page](https://user-images.githubusercontent.com/97060856/215579909-f14c9d81-9386-40b8-9eb8-3fee40ad3021.png)
+## Design Documentation
+### FTU Explorer
+- Q1 2023: [MVP1](https://github.com/hubmapconsortium/hra-ui/wiki/Functional-Tissue-Unit-Explorer---Design-Notes-for-Development)
+- Q1 2024: 
+
+### Human Reference Atlas Website
+- MVP0 Q1 2024:
+
