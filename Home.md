@@ -16,9 +16,9 @@
 
 ## Design Documentation
 ### FTU Explorer
-- Q1 2023: [MVP1](https://github.com/hubmapconsortium/hra-ui/wiki/Design-Notes-FTU-Explorer-MVP1)
-- Q1 2024: [MVP2](https://github.com/hubmapconsortium/hra-ui/wiki/Design-Notes-FTU-Explorer-MVP2)
+- Q1 2023: [MVP1](https://github.com/hubmapconsortium/hra-ui/wiki/FTU-Explorer-Design-MVP1)
+- Q1 2024: [MVP2](https://github.com/hubmapconsortium/hra-ui/wiki/FTU-Explorer-Design-MVP2)
 
 ### Human Reference Atlas Website
-- Q1 2024: [MVP0](https://github.com/hubmapconsortium/hra-ui/wiki/Design-Notes-HRA-MVP0)
+- Q1 2024: [MVP0](https://github.com/hubmapconsortium/hra-ui/wiki/HRA-Design-MVP0)
 
