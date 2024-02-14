@@ -3,7 +3,7 @@
 - [Component Library](https://www.figma.com/file/gQEMLugLjweDvbsNNUVffD/Human-Reference-Atlas-Design-System?type=design&node-id=103-4&mode=design)
 - Breakpoints modeled from [GitHub Primer](https://www.figma.com/proto/AwS7caXwnBn1AqgiG93Zxn/HRA-Portal-Redesign---7th-Release-(v2.1)?page-id=276%3A1145&type=design&node-id=297-1745&viewport=-668%2C-193%2C0.31&t=mqX3EXs8e1WmPJ3D-1&scaling=scale-down&starting-point-node-id=297%3A1745&show-proto-sidebar=1&mode=design)
 
-# Global User Stories
+# HRA Design System User Stories
 User stories relevant for every page of the HRA website:
 - As a user, I need this website to be responsive to all breakpoints, so that I may view it cohesively on any device.
 - As a user, I need a floating action button to access the navigation menu on certain breakpoints, so that I can quickly complete my goals.
