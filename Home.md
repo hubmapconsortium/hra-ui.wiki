@@ -2,7 +2,7 @@
 ## Help Center
 Section last updated: 9/23/2024
 ### Exploration User Interface (EUI)
-- Using the Exploration User Interface (EUI)
+- [Using the Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Using-the-Exploration-User-Interface)
 
 ## Development Resources
 - [Dependency Injection](https://github.com/hubmapconsortium/hra-ui/wiki/Dependency-Injection)
