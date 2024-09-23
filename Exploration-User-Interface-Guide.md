@@ -10,8 +10,7 @@
 - [Tutorial: Using the Exploration User Interface (EUI) on the GTEx Portal](https://youtu.be/CWCGORb2zZ4?si=FueP57LzhOqVQ_7l)
 - [Spatial Search in the Exploration User Interface](https://youtu.be/UfxMpzatowE?si=9Xpah4FpncxeF8BY)
 
-# EUI Feature: Spatial Search
-### How to Use the Spatial Search
+# How to Use the Spatial Search
 1. Start: Click the Add Spatial Search button.
 2. Select: Choose a donor sex and an organ to explore.
 3. Explore: Use the Probing Sphere to explore the organ in 3D Space by colliding with Tissue Blocks. Data updates on the left side menu as Tissue Block collisions are detected.
