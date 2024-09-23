@@ -1,4 +1,4 @@
-# Using the Exploration User Interface (EUI)
+# Exploration User Interface Guide
 ### YouTube Videos: Demos & Tutorials
 - [EUI 1.7.0 Demo](https://youtu.be/YAHJqvD3Q_8?si=voTdTSMZ_ZZsp0Mi)
 - [How to double-check a RUI registration with the EUI](https://youtu.be/UloDIG0S64w?si=0T_bEC47Jk5RY9uy)
