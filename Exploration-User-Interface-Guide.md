@@ -1,15 +1,16 @@
-# Exploration User Interface Guide
+# How to Use the Exploration User Interface
+- Select Organ: One can navigate available organs by selecting them from the carousel above the stage or using the ontology on the left.
+- Filter: Above the Search is the Filter icon which opens a flyout with many options (e.g. Sex, Assay Types, etc) for refining what tissue data is presented.
+- Registered Blocks: It is possible to select a block of tissue samples either using the bodies on stage or the cards in the right column. Color coding helps to identify different selections.
+- Data: Using the cards in the right column, click on items to dig deeper into the data.
+
 ### YouTube Videos: Demos & Tutorials
 - [EUI 1.7.0 Demo](https://youtu.be/YAHJqvD3Q_8?si=voTdTSMZ_ZZsp0Mi)
 - [How to double-check a RUI registration with the EUI](https://youtu.be/UloDIG0S64w?si=0T_bEC47Jk5RY9uy)
 - [Tutorial: Using the Exploration User Interface (EUI) on the GTEx Portal](https://youtu.be/CWCGORb2zZ4?si=FueP57LzhOqVQ_7l)
 - [Spatial Search in the Exploration User Interface](https://youtu.be/UfxMpzatowE?si=9Xpah4FpncxeF8BY)
-## How to Use the Exploration User Interface
-- Select Organ: One can navigate available organs by selecting them from the carousel above the stage or using the ontology on the left.
-- Filter: Above the Search is the Filter icon which opens a flyout with many options (e.g. Sex, Assay Types, etc) for refining what tissue data is presented.
-- Registered Blocks: It is possible to select a block of tissue samples either using the bodies on stage or the cards in the right column. Color coding helps to identify different selections.
-- Data: Using the cards in the right column, click on items to dig deeper into the data.
-## EUI Feature: Spatial Search
+
+# EUI Feature: Spatial Search
 ### How to Use the Spatial Search
 1. Start: Click the Add Spatial Search button.
 2. Select: Choose a donor sex and an organ to explore.
@@ -28,7 +29,7 @@
 - Rotate: Modify the camera view by using the mouse or trackpad to click and drag in the desired direction.
 - Reset: Click the Reset Camera View button or the Reset Probing Sphere button to start fresh.
 
-## About
+# About
 The HRA Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The CCF EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
 ### The Human Biomolecular Atlas Program
 The Human Biomolecular Atlas Program (HuBMAP) will develop the next generation of molecular analysis technologies, computational tools, and generate foundational tissue maps in order to accelerate the construction of an atlas of the human body at single-cell resolution for understanding the relationship between tissue organization and function.
