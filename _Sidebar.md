@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Help Center|https://github.com/hubmapconsortium/hra-ui/wiki#help-center]]
-  - [Standard Operating Procedures (SOPs)](https://github.com/hubmapconsortium/hra-ui/wiki#application-guides)
+  - [Standard Operating Procedures (SOPs)](https://github.com/hubmapconsortium/hra-ui/wiki#standard-operating-procedures)
   - [Application Guides](https://github.com/hubmapconsortium/hra-ui/wiki#application-guides)
     - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Exploration-User-Interface)
     - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
