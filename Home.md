@@ -7,7 +7,7 @@ Use Human Reference Atlas applications with standard operating procedures and us
 - Zenodo: [Human Reference Atlas](https://zenodo.org/communities/hra/records?q=&l=list&p=1&s=10&sort=newest)
 
 ### Application Guides
-- [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Exploration-User-Interface-Guide)
+- [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Exploration-User-Interface)
 - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
 
 ### HRA Product Team Resources
