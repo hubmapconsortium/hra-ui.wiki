@@ -1,5 +1,7 @@
 # About
-The HRA Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The CCF EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
+The HRA Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
+
+![10 7 2024 - EUI](https://github.com/user-attachments/assets/05cf6ea7-9c84-4ac7-97d5-2087a3d391d0)
 
 # How to Use the Exploration User Interface
 - Select Organ: One can navigate available organs by selecting them from the carousel above the stage or using the ontology on the left.
@@ -30,6 +32,3 @@ The HRA Exploration User Interface (EUI) represents data across multiple scales,
 - Zoom: Use the mouse wheel or trackpad to zoom in and out.
 - Rotate: Modify the camera view by using the mouse or trackpad to click and drag in the desired direction.
 - Reset: Click the Reset Camera View button or the Reset Probing Sphere button to start fresh.
-
-
-![10 7 2024 - EUI](https://github.com/user-attachments/assets/05cf6ea7-9c84-4ac7-97d5-2087a3d391d0)
