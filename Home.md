@@ -8,6 +8,7 @@ Use Human Reference Atlas applications with standard operating procedures and us
 
 ### Application Guides
 - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Exploration-User-Interface-Guide)
+- [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
 
 ### HRA Product Team Resources
 Resources and guides for the HRA Product Team:
