@@ -1,3 +1,6 @@
+# About
+The HRA Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The CCF EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
+
 # How to Use the Exploration User Interface
 - Select Organ: One can navigate available organs by selecting them from the carousel above the stage or using the ontology on the left.
 - Filter: Above the Search is the Filter icon which opens a flyout with many options (e.g. Sex, Assay Types, etc) for refining what tissue data is presented.
@@ -28,9 +31,5 @@
 - Rotate: Modify the camera view by using the mouse or trackpad to click and drag in the desired direction.
 - Reset: Click the Reset Camera View button or the Reset Probing Sphere button to start fresh.
 
-# About
-The HRA Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The CCF EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
-### The Human Biomolecular Atlas Program
-The Human Biomolecular Atlas Program (HuBMAP) will develop the next generation of molecular analysis technologies, computational tools, and generate foundational tissue maps in order to accelerate the construction of an atlas of the human body at single-cell resolution for understanding the relationship between tissue organization and function.
-### Human Reference Atlas (HRA) and Common Coordinate Framework (CCF)
-The Human Reference Atlas (HRA) is under active development. It aims to semantically annotate and spatially index HuBMAP data for efficient spatial and semantic search, browsing, and filtering. The CCF v1.0.0 became available in June 2020. The CCF Ontology is available as an [OWL file](http://purl.org/ccf/latest/ccf.owl), on [GitHub](https://github.com/hubmapconsortium/hubmap-ontology), and on [BioPortal](https://bioportal.bioontology.org/ontologies/CCF). For documentation, see [HRA Portal](https://humanatlas.io/) and preprint of CCF Ontology publication on [arxiv](https://arxiv.org/abs/2007.14474).
+
+![10 7 2024 - EUI](https://github.com/user-attachments/assets/05cf6ea7-9c84-4ac7-97d5-2087a3d391d0)
