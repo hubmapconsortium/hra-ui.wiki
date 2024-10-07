@@ -1,7 +1,6 @@
 - [[Home]]
 - [[Help Center|https://github.com/hubmapconsortium/hra-ui/wiki#help-center]]
   - [Standard Operating Procedures (SOPs)](https://github.com/hubmapconsortium/hra-ui/wiki#application-guides)
-    - [Human Reference Atlas SOPs](https://zenodo.org/communities/hra/records?q=&l=list&p=1&s=10&sort=newest)
   - [Application Guides](https://github.com/hubmapconsortium/hra-ui/wiki#application-guides)
     - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Exploration-User-Interface)
     - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
