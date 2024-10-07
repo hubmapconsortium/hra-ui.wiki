@@ -1,4 +1,3 @@
 - [[Home]]
-- Help Center
 - [[HRA Developer Guides|Developer-Guides]]
 - [[HRA Designer Resources|HRA-Designer-Resources]]
