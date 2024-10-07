@@ -1,18 +1,19 @@
-# Figma Design Resources
-### HRA Design System Repository
+# Figma
+## HRA Design System Repository
 The HRA Design System Repository is the single source of truth for all HRA components, patterns, and text variables.
 - [Style Guide](https://www.figma.com/file/gQEMLugLjweDvbsNNUVffD/Human-Reference-Atlas-Design-System?type=design&node-id=0-1&mode=design)
 - [Component Library](https://www.figma.com/design/gQEMLugLjweDvbsNNUVffD/Explorer-Design-System-Repository?node-id=4844-22169&t=oKgBKwYzPztaW9q6-4)
 - [UI Typography Sheet](https://www.figma.com/design/gQEMLugLjweDvbsNNUVffD/Explorer-Design-System-Repository?node-id=5107-23200&t=oKgBKwYzPztaW9q6-4)
 - [Vega-lite Patterns](https://www.figma.com/design/gQEMLugLjweDvbsNNUVffD/Explorer-Design-System-Repository?node-id=4563-25025&t=oKgBKwYzPztaW9q6-4)
-### HRA Components
+## HRA Components
 This file breaks up components by pages for the development team to organize in the HRA Design System Storybook.
 - [HRA Components](https://www.figma.com/design/BCEJn9KCIbBJ5MzqnojKQp/HRA-Components?node-id=2-841)
-### Individual Website Specifications
+## Individual Website Specifications
 All HRA UIs are contained within the [Human Reference Atlas project](https://www.figma.com/files/team/1067505980071544836/project/52060138/Human-Reference-Atlas?fuid=1062453043703287479) in Figma.
-### Design Information Architecture
+## Design Information Architecture
 This file contains conceptual brainstorming on how best to organize the HRA product line from a product-focused, user-centered design standpoint.
 - [HRA Information Architecture](https://www.figma.com/board/H3CK8StFdAphCFtFAHAwhM/Information-Architecture?node-id=957-1985&t=KaV3ucO7hIWHkixA-4)
+
 
 # Deprecated: Former Design Handoff Notes
 As of 9/23/2024: Handoffs are no longer documented in wiki format. The HRA Product Team uses a combination of Figma and GitHub issues to document design handoffs.
