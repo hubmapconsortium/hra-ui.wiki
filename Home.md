@@ -7,8 +7,10 @@ Use standard operating procedures and guides for Human Reference Atlas applicati
 - [HRA Standard Operating Procedures](https://zenodo.org/communities/hra/records?q=&l=list&p=1&s=10&sort=newest)
 
 ### Application Guides
-- [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Exploration-User-Interface)
-- [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
+Each guide contains step-by-step instructions on how to use HRA applications.
+- Cell Distance Explorer
+- [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
+- [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
 ## HRA Product Team Resources
 Resources and guides for the HRA Product Team:
