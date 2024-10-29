@@ -2,8 +2,9 @@
 - [[Help Center|https://github.com/hubmapconsortium/hra-ui/wiki#help-center]]
   - [Standard Operating Procedures (SOPs)](https://github.com/hubmapconsortium/hra-ui/wiki#standard-operating-procedures)
   - [Application Guides](https://github.com/hubmapconsortium/hra-ui/wiki#application-guides)
-    - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Exploration-User-Interface)
-    - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/App-Guide:-Registration-User-Interface)
+    - Cell Distance Explorer
+    - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
+    - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 - [HRA Product Team Resources](https://github.com/hubmapconsortium/hra-ui/wiki#hra-product-team-resources)
   - [[Designer Resources|HRA-Designer-Resources]]
   - [[Developer Guides|Developer-Guides]]
