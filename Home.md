@@ -8,11 +8,11 @@ Standardized workflows for the Human Reference Atlas.
 
 ### Application Guides
 Each guide contains step-by-step instructions for using Human Reference Atlas applications.
-- Draft: [Cell Distance Explorer](https://github.com/hubmapconsortium/hra-ui/wiki/Draft:-Cell-Distance-Explorer)
 - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
 - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
 ## HRA Product Team Resources
 Resources and guides for the HRA Product Team:
 - [Designer Resources](https://github.com/hubmapconsortium/hra-ui/wiki/HRA-Designer-Resources)
+  - Draft App Guide: [Cell Distance Explorer](https://github.com/hubmapconsortium/hra-ui/wiki/Draft:-Cell-Distance-Explorer)
 - [Developer Guides](https://github.com/hubmapconsortium/hra-ui/wiki/Developer-Guides)
