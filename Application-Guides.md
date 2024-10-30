@@ -6,6 +6,7 @@ Each application guide organizes learning resources relevant to a specific appli
 - Step-by-step guides to complete workflows
 
 ## Table of Contents
+Available application guides listed alphabetically:
 - [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
 - [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
