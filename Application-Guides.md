@@ -1,3 +1,17 @@
+# Application Guides for the Human Reference Atlas
+Each application guide organizes learning resources relevant to a specific application:
+- Video tutorials and demonstrations
+- Standard operating procedures
+- Feature maps of applications
+- Step-by-step guides to complete workflows
+
+## Table of Contents
+- [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides/_edit#exploration-user-interface)
+- [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides/_edit#registration-user-interface)
+
+
+***
+
 
 # Exploration User Interface
 ### About
