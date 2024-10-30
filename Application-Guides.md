@@ -7,8 +7,8 @@ Each application guide organizes learning resources relevant to a specific appli
 
 ## Table of Contents
 Available application guides listed alphabetically:
-- [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
-- [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
+1. [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
+2. [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
 
 ***
@@ -18,8 +18,7 @@ Available application guides listed alphabetically:
 ### About
 The Exploration User Interface (EUI) represents data across multiple scales, supporting navigation by multiple coordinate systems, including spatial, physiologic, and organ-based browsing. The first proof-of-concept user interface for the CCF v1.0.0 became available in June 2020. The EUI continues to evolve as more data becomes available. The EUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
 
-### Learning Resources
-#### YouTube Videos: Demos & Tutorials
+### Videos
 - [EUI 1.7.0 Demo](https://youtu.be/YAHJqvD3Q_8?si=voTdTSMZ_ZZsp0Mi)
 - [How to double-check a RUI registration with the EUI](https://youtu.be/UloDIG0S64w?si=0T_bEC47Jk5RY9uy)
 - [Tutorial: Using the Exploration User Interface (EUI) on the GTEx Portal](https://youtu.be/CWCGORb2zZ4?si=FueP57LzhOqVQ_7l)
@@ -63,11 +62,10 @@ The Exploration User Interface (EUI) represents data across multiple scales, sup
 ### About
 The Registration User Interface (RUI) supports the registration of three-dimensional (3D) tissue blocks within 3D organ models. A first beta of the RUI became available in October 2020. Registration data is used in current versions of the Human Reference Atlas and the Exploration User Interface (EUI). The RUI code is available on [GitHub](https://github.com/hubmapconsortium/ccf-ui).
 
-### Learning Resources
-#### Standard Operating Procedures
+### Standard Operating Procedures
 - [Using the CCF Registration User Interface](https://doi.org/10.5281/zenodo.6628366)
 
-#### YouTube Videos: Demos & Tutorials
+### Videos
 - [RUI v3.8](https://youtu.be/j4f9_xdBrK0?si=MB6Ob3qP4mqxDe1b)
 - [How to double-check a RUI registration with the EUI](https://youtu.be/UloDIG0S64w?si=0T_bEC47Jk5RY9uy)
 
