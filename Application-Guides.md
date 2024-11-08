@@ -27,12 +27,13 @@ The ASCT+B Reporter is a visualization tool to explore, compare, and construct A
 
 ## Application Guide
 ### How to Compare Data
-1. Use templates to format data into an ASCT+B Table or an OMAP Compare Table.
-2. In Step 1 on the Compare Data panel, add data to compare in two ways:
+1. In the ASCT+B Reporter application, click the Compare button in top toolbar to open the Compare side panel.
+2. Use templates to format data into an ASCT+B Table or an OMAP Compare Table.
+2. Add data to compare in two ways:
     1. Upload an ASCT+B Table or OMAP Compare Table CSV or XLSX.
     2. Add the URL of a publicly accessible Google Sheet.
 4. Optional: Add a title and description for the dataset.
-5. Select a color for visualizing the data.
+5. Optional: Select a color for visualizing the data.
 6. Optional: Add more datasets by clicking the Add button, then repeat step 1 and step 2 for each additional dataset.
 7. Click the Compare button to generate the visualization to start comparing.
 
