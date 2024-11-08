@@ -27,7 +27,7 @@ The ASCT+B Reporter is a visualization tool to explore, compare, and construct A
 
 ## Application Guide
 ### How to Add Data for Comparison
-#### Add data to compare:
+The ASCT+B Reporter currently supports comparing:
 - ASCT+B Tables to ASCT+B Tables
 - ASCT+B Tables to experimental data
 - ASCT+B Tables to OMAP Tables
