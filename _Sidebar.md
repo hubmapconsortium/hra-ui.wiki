@@ -5,7 +5,6 @@
     - [ASCT+B Reporter](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#asctb-reporter)
     - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
     - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
-
 - [HRA Product Team Resources](https://github.com/hubmapconsortium/hra-ui/wiki#hra-product-team-resources)
   - [[Designer Resources|HRA-Designer-Resources]]
     - Draft App Guide: [Cell Distance Explorer](https://github.com/hubmapconsortium/hra-ui/wiki/Draft:-Cell-Distance-Explorer)
