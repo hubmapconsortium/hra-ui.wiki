@@ -6,9 +6,10 @@ Each application guide organizes learning resources relevant to a specific appli
 - Step-by-step guides to complete workflows
 
 ## Table of Contents
-Available application guides listed alphabetically:
-1. [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
-2. [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
+Available application guides (listed in alphabetical order):
+1. [ASCT+B Reporter](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#asctb-reporter)
+2. [Exploration User Interface (EUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
+3. [Registration User Interface (RUI)](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
 
 ***
