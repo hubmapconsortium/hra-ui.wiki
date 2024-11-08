@@ -6,6 +6,7 @@ The Human Reference Atlas aims to map all of the cells of the human body to adva
 # Help Center
 ## Application Guides
 Each guide contains step-by-step instructions for using Human Reference Atlas applications.
+- ASCT+B Reporter
 - [Exploration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#exploration-user-interface)
 - [Registration User Interface](https://github.com/hubmapconsortium/hra-ui/wiki/Application-Guides#registration-user-interface)
 
