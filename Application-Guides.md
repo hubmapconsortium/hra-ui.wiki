@@ -13,6 +13,38 @@ Available application guides listed alphabetically:
 
 ***
 
+# ASCT+B Reporter
+### About
+The ASCT+B Reporter is a visualization tool to explore, compare, and construct Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) tables and Organ Mapping Antibody Panel (OMAP) tables.
+
+### Videos
+- [ASCT+B Reporter Demo (December 2021)](https://youtu.be/pzUFmDhQEO8?si=Y6RgIAdreUqwh2jd)
+
+## Feature Map
+![asctb-reporter-2 14 2024](https://github.com/user-attachments/assets/1b19f8f7-18cb-4360-a717-020640645e9a)
+
+
+## Application Guide
+### How to Compare Data
+1. Use templates to format data into an ASCT+B Table or an OMAP Compare Table.
+2. In Step 1 on the Compare Data panel, add data to compare in two ways:
+    1. Upload an ASCT+B Table or OMAP Compare Table CSV or XLSX.
+    2. Add the URL of a publicly accessible Google Sheet.
+4. Optional: Add a title and description for the dataset.
+5. Select a color for visualizing the data.
+6. Optional: Add more datasets by clicking the Add button, then repeat step 1 and step 2 for each additional dataset.
+7. Click the Compare button to generate the visualization to start comparing.
+
+#### How to Make a Google Sheet Publicly Accessible
+1. Locate and open the Google Sheet for comparison.
+2. Click the Share button in the top right toolbar.
+3. The Share modal is now visible > Locate the General Access section.
+4. In the General Access dropdown, select “Anyone with the link”.
+5. In the General Access area, select “Viewer” permissions.
+6. Click the Done button.
+
+
+***
 
 # Exploration User Interface
 ### About
