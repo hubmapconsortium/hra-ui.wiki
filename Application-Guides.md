@@ -26,7 +26,12 @@ The ASCT+B Reporter is a visualization tool to explore, compare, and construct A
 
 
 ## Application Guide
-### How to Compare Data
+### How to Add Data for Comparison
+#### Add data to compare:
+- ASCT+B Tables to ASCT+B Tables
+- ASCT+B Tables to experimental data
+- ASCT+B Tables to OMAP Tables
+
 1. In the ASCT+B Reporter application, click the Compare button in top toolbar to open the Compare side panel.
 2. Use templates to format data into an ASCT+B Table or an OMAP Compare Table.
 2. Add data to compare in two ways:
